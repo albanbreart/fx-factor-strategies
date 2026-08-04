@@ -1,0 +1,26 @@
+# Données sous licence WRDS Datastream — NE JAMAIS committer.
+fx_spot.csv
+fx_forward.csv
+rates.csv
+data_cache/
+*.pkl
+*.parquet
+
+# Identifiants
+.pgpass
+.env
+
+# Sorties LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
