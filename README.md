@@ -47,6 +47,13 @@ The result is reported as found, not buried.
 
 ![Cumulative factor returns](assets/factors_cumret.png)
 
+The cross-sectional carry weights show what the strategy is actually doing month to month —
+long the high-yielders, short the low-yielders, with the composition rotating as rate
+differentials move. The JPY short is close to structural over the sample, which is also where
+the crash risk lives.
+
+![Cross-sectional carry weights](assets/cs_carry_weights.png)
+
 ### 3. Building portfolios from factors beats building them from currencies
 
 All portfolios scaled to 10% annualised volatility, so Sharpe ratios are directly comparable.
@@ -156,8 +163,9 @@ WRDS Datastream data is licensed and is deliberately not redistributed here; `.g
 blocks the CSVs so they cannot be committed by accident. Every result table in
 `outputs/tables/` is the real WRDS run.
 
-The report-compilation step of the script expects LaTeX templates that are not published here
-(see *What is mine* above) and will be skipped; the analysis itself is unaffected.
+The report-compilation step expects LaTeX templates that are not published here (see *What is
+mine* above). The script handles their absence: it logs a warning and falls back to a minimal
+document skeleton, so the analysis, the tables and the figures are unaffected.
 
 ## Layout
 
