@@ -99,8 +99,8 @@ is quantified rather than asserted.
 `fx_factor_project.py` — the full pipeline, from raw data through to every table and figure
 below — is my own work, written for a coursework project at EPFL.
 
-The written report was a group deliverable and is not published here, along with the assignment
-brief, since neither is mine alone to publish. What you see are the results the code produces.
+The written report and the assignment brief are not published here. What you see are the results
+the code produces.
 
 ---
 
