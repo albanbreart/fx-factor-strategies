@@ -94,14 +94,13 @@ is quantified rather than asserted.
 
 ---
 
-## What is mine in this repository
+## What is in this repository
 
-This was a four-person coursework project: **Alban Bréart de Boisanger, Eloi Dumazy,
-Arthur Gavignet, Matthias Quin**.
+`fx_factor_project.py` — the full pipeline, from raw data through to every table and figure
+below — is my own work, written for a coursework project at EPFL.
 
-The code published here — `fx_factor_project.py`, the full pipeline from raw data to tables and
-figures — is mine. The written report was a collective deliverable and is **not** included here,
-along with the assignment brief, since neither is mine alone to publish.
+The written report was a group deliverable and is not published here, along with the assignment
+brief, since neither is mine alone to publish. What you see are the results the code produces.
 
 ---
 
